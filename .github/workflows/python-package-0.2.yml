@@ -1,9 +1,6 @@
 name: AgentChat 0.2 Pypi Package
 
 on:
-  push:
-    tags:
-      - "0.2.*"
   workflow_dispatch:
     inputs:
       tag:
